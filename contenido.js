@@ -62,6 +62,28 @@ window.PORTAFOLIO = {
       "modoImagen": "normal"
     },
     {
+      "titulo": "Snack Fitness",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android de entrenamiento personalizado que permite realizar rutinas de ejercicio, consultar un catálogo de actividades y registrar sesiones. Incorpora elementos de gamificación mediante mascotas coleccionables, evoluciones, animaciones y recompensas cosméticas.",
+      "imagen": "imagenes/proyectos/snack-fitness-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "SQLite",
+        "JSON",
+        "Canvas",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
       "titulo": "Branchly",
       "categoria": "Prototipos Android",
       "descripcion": "Aplicación Android que permite crear cuestionarios interactivos con árboles de decisiones personalizados, generando recordatorios según las respuestas del usuario. Incluye programación flexible, calendario de actividades, estadísticas y copias de seguridad.",
@@ -85,6 +107,35 @@ window.PORTAFOLIO = {
         {
           "texto": "Descargar APK ↘",
           "url": "descargas/branchly.apk",
+          "clase": "apk-download"
+        }
+      ],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "Bug Lord",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android de diagnóstico de errores orientada a desarrolladores. Permite registrar fallos de aplicaciones, consultar informes técnicos, recibir notificaciones de incidencias y exportar registros, facilitando la identificación y comprensión de errores de programación.",
+      "imagen": "imagenes/proyectos/bug-lord-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "SQLite",
+        "ApplicationExitInfo",
+        "Foreground Services",
+        "ContentProvider",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [
+        {
+          "texto": "Descargar APK ↘",
+          "url": "descargas/app-bug-lord.apk",
           "clase": "apk-download"
         }
       ],
@@ -166,6 +217,147 @@ window.PORTAFOLIO = {
           "texto": "Descargar APK ↘",
           "url": "descargas/bitacoraskylander-desarrollo.apk",
           "clase": "project-link-secondary apk-download"
+        }
+      ],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "MoonTube",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android alternativa para explorar y reproducir contenido de YouTube mediante una interfaz personalizada. Incluye búsquedas, gestión de favoritos, listas de reproducción, seguimiento de canales, historial y recomendaciones de vídeos",
+      "imagen": "imagenes/proyectos/moontube-moon-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "HTML",
+        "JavaScript",
+        "YouTube Data API v3",
+        "YouTube IFrame Player API",
+        "WebView",
+        "Glide",
+        "RecyclerView",
+        "SharedPreferences",
+        "JSON",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "MoonTube Music",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android especializada en la reproducción y organización de contenido musical de YouTube. Incluye listas de reproducción, colas musicales, reproducción aleatoria, temporizador, estadísticas de escucha y personalización de la experiencia musical",
+      "imagen": "imagenes/proyectos/moontube-moon-music-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "HTML",
+        "JavaScript",
+        "YouTube Data API v3",
+        "YouTube IFrame Player API",
+        "WebView",
+        "Glide",
+        "RecyclerView",
+        "SharedPreferences",
+        "JSON",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "Clases",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android diseñada para la gestión de clases particulares. Permite organizar horarios, administrar alumnos y familiares, registrar asistencias, configurar tarifas y gestionar cobros mediante un calendario integrado",
+      "imagen": "imagenes/proyectos/clases-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "SQLite",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [
+        {
+          "texto": "Descargar APK ↘",
+          "url": "descargas/app-clases.apk",
+          "clase": "apk-download"
+        }
+      ],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "Animes",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android destinada a gestionar y organizar una colección personal de animes. Permite registrar animes vistos y pendientes, realizar valoraciones, seleccionar personajes favoritos, consultar estadísticas de visualización y generar un ranking personalizado de los diez mejores animes.",
+      "imagen": "imagenes/proyectos/descarga.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "SharedPreferences",
+        "JSON",
+        "RecyclerView",
+        "AndroidX",
+        "Material Design",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [
+        {
+          "texto": "Descargar APK ↘",
+          "url": "descargas/app-animes.apk",
+          "clase": "apk-download"
+        }
+      ],
+      "destacado": false,
+      "modoImagen": "icono"
+    },
+    {
+      "titulo": "Libros",
+      "categoria": "Prototipos Android",
+      "descripcion": "Aplicación Android destinada a gestionar una biblioteca personal, permitiendo registrar y organizar libros mediante una interfaz sencilla y almacenamiento local de la información",
+      "imagen": "imagenes/proyectos/libros-icon.png",
+      "github": "",
+      "demo": "",
+      "tecnologias": [
+        "Java",
+        "Android SDK",
+        "Android Studio",
+        "XML",
+        "SQLite",
+        "RecyclerView",
+        "AndroidX",
+        "Material Design",
+        "Gradle"
+      ],
+      "galeria": [],
+      "enlaces": [
+        {
+          "texto": "Descargar APK ↘",
+          "url": "descargas/app-libros.apk",
+          "clase": "apk-download"
         }
       ],
       "destacado": false,
