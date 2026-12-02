@@ -62,28 +62,6 @@ window.PORTAFOLIO = {
       "modoImagen": "normal"
     },
     {
-      "titulo": "Snack Fitness",
-      "categoria": "Prototipos Android",
-      "descripcion": "Aplicación Android de entrenamiento personalizado que permite realizar rutinas de ejercicio, consultar un catálogo de actividades y registrar sesiones. Incorpora elementos de gamificación mediante mascotas coleccionables, evoluciones, animaciones y recompensas cosméticas.",
-      "imagen": "imagenes/proyectos/snack-fitness-icon.png",
-      "github": "",
-      "demo": "",
-      "tecnologias": [
-        "Java",
-        "Android SDK",
-        "Android Studio",
-        "XML",
-        "SQLite",
-        "JSON",
-        "Canvas",
-        "Gradle"
-      ],
-      "galeria": [],
-      "enlaces": [],
-      "destacado": false,
-      "modoImagen": "icono"
-    },
-    {
       "titulo": "Branchly",
       "categoria": "Prototipos Android",
       "descripcion": "Aplicación Android que permite crear cuestionarios interactivos con árboles de decisiones personalizados, generando recordatorios según las respuestas del usuario. Incluye programación flexible, calendario de actividades, estadísticas y copias de seguridad.",
